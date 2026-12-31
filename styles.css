@@ -346,3 +346,6 @@ dialog::backdrop{background:#17193d63;backdrop-filter:blur(2px)}
   .dialog-end .primary{flex-grow:1}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.author-links { padding-block: 1rem 1.5rem; color: var(--muted); font-size: .875rem; text-align: center; }
+.author-links a { color: inherit; text-underline-offset: .18em; }

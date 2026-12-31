@@ -1,6 +1,6 @@
 # SEO Opportunity Finder
 
-Find pages and queries with low CTR, rankings close to the top three, traffic declines or competing URLs. The app reads search reports in your browser and turns them into a prioritized CSV with suggested follow-up checks. English and Russian are built in.
+Find pages and queries with low CTR, rankings close to the top three, traffic declines or competing URLs. The app reads search reports in your browser and turns them into a prioritized CSV with suggested follow-up checks.
 
 **[Open the live demo](https://founderbyai.github.io/seo-opportunity-finder/)** · [Download for offline use](https://github.com/FounderByAI/seo-opportunity-finder/archive/refs/heads/main.zip)
 
@@ -18,7 +18,7 @@ To try the importer without sharing real data, expand **Which export should I us
 ### Supported reports
 
 - **[Google Search Console](https://support.google.com/webmasters/answer/12919797?hl=en)** — export the Search results performance report to Excel or a CSV ZIP. Individual Pages and Queries tables work too. Use one dimension at a time. A page list and a query list have no reliable row-by-row correspondence. For competing URL analysis, use a combined export with page and query dimensions from the [Search Analytics API](https://developers.google.com/webmaster-tools/v1/searchanalytics/query) or another source.
-- **[Yandex Webmaster](https://yandex.ru/support/webmaster/ru/service/queries-export)** — export advanced search query analytics by URL as CSV. Russian headers, Windows-1251, semicolon delimiters and decimal commas are supported.
+- **Yandex Webmaster** — export advanced search query analytics by URL as CSV. Localized headers, Windows-1251, semicolon delimiters and decimal commas are supported.
 - **Custom data** — include Page or Query plus Clicks and Impressions. Position and Date are optional. The app also recognizes paired current/previous metric columns. For example:
 
 ```csv
@@ -52,4 +52,6 @@ Run the calculation and import tests with Node.js 22 or later.
 node --test test/analytics.test.cjs
 ```
 
-[MIT License](LICENSE) · FounderByAI
+[MIT License](LICENSE)
+
+Built by [Evgeny](https://github.com/FounderByAI) · [X](https://x.com/FounderByAI) · [Telegram](https://t.me/FounderByAI)
